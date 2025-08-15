@@ -1,0 +1,188 @@
+2025-08-13 01:14:13:1413 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:15:24:1524 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:15:55:1555 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:22:02:222 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:22:31:2231 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:33:44:3344 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:33:51:3351 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:37:19:3719 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:37:24:3724 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:38:51:3851 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:42:54:4254 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-13 01:44:09:449 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-14 13:26:07:267 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 00:33:59:3359 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 00:34:44:3444 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 00:35:09:359 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 00:37:39:3739 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 00:56:30:5630 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 01:10:09:109 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 01:15:46:1546 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 01:44:57:4457 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 01:48:14:4814 http: GET /v1/apiHealth 202 58 - 6.221 ms
+
+2025-08-15 01:48:22:4822 info: List most polluted cities with description
+2025-08-15 01:48:22:4822 info: URL: https://be-recruitment-task.onrender.com/cities
+2025-08-15 01:48:22:4822 error: Error fetching data: Request failed with status code 404
+2025-08-15 01:48:22:4822 http: GET /v1/cities/ 400 49 - 620.551 ms
+
+2025-08-15 01:49:08:498 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 01:49:14:4914 info: List most polluted cities with description
+2025-08-15 01:49:14:4914 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 01:49:15:4915 error: Error fetching data: Request failed with status code 401
+2025-08-15 01:49:15:4915 http: GET /v1/cities/ 400 49 - 517.993 ms
+
+2025-08-15 02:01:38:138 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:01:46:146 info: List most polluted cities with description
+2025-08-15 02:01:46:146 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:01:47:147 info: data: [object Object]
+2025-08-15 02:01:47:147 info: bearerToken: 7jt8x6rv
+2025-08-15 02:01:47:147 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:01:47:147 error: Error fetching data: Request failed with status code 400
+2025-08-15 02:01:47:147 http: GET /v1/cities/ 400 49 - 748.803 ms
+
+2025-08-15 02:02:38:238 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:04:34:434 info: List most polluted cities with description
+2025-08-15 02:04:34:434 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:04:35:435 info: data: {"token":"yrl4jxhq","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:04:35:435 info: bearerToken: yrl4jxhq
+2025-08-15 02:04:35:435 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:04:35:435 error: Error fetching data: Request failed with status code 400
+2025-08-15 02:04:35:435 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 825.342 ms
+
+2025-08-15 02:07:26:726 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:07:32:732 info: List most polluted cities with description
+2025-08-15 02:07:32:732 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:07:33:733 info: data: {"token":"4po8w5mj","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:07:33:733 info: bearerToken: 4po8w5mj
+2025-08-15 02:07:33:733 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:07:33:733 error: Error fetching data: Request failed with status code 400
+2025-08-15 02:07:33:733 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 1200.796 ms
+
+2025-08-15 02:08:12:812 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:08:17:817 info: List most polluted cities with description
+2025-08-15 02:08:17:817 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:08:18:818 info: data: {"token":"7i1xyy5f","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:08:18:818 info: bearerToken: 7i1xyy5f
+2025-08-15 02:08:18:818 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:08:18:818 error: Error fetching data: Request failed with status code 400
+2025-08-15 02:08:18:818 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 1122.264 ms
+
+2025-08-15 02:08:34:834 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:08:37:837 info: List most polluted cities with description
+2025-08-15 02:08:37:837 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:08:38:838 info: data: {"token":"2szc6ahw","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:08:38:838 info: bearerToken: 2szc6ahw
+2025-08-15 02:08:38:838 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:08:38:838 error: Error fetching data: AxiosError: Request failed with status code 400
+2025-08-15 02:08:38:838 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 1141.051 ms
+
+2025-08-15 02:11:27:1127 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:12:03:123 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:12:12:1212 info: List most polluted cities with description
+2025-08-15 02:12:12:1212 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:12:13:1213 info: data: {"token":"1qi8rbjs","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:12:13:1213 info: bearerToken: 1qi8rbjs
+2025-08-15 02:12:13:1213 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:12:13:1213 error: Error fetching data: AxiosError: Request failed with status code 400
+2025-08-15 02:12:13:1213 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 949.309 ms
+
+2025-08-15 02:13:15:1315 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:13:28:1328 info: List most polluted cities with description
+2025-08-15 02:13:28:1328 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:13:28:1328 info: data: {"token":"6q8oji0i","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:13:28:1328 info: bearerToken: 6q8oji0i
+2025-08-15 02:13:28:1328 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:13:29:1329 info: Mock API result: [{"name":"Warsaw","pollution":58.2},{"name":"Waršaw ","pollution":58},{"name":"kRaKóW","pollution":57.1},{"name":"Station 104 - Silesia (Station)","pollution":55.9},{"name":"Lublin","pollution":55.1},{"name":"PoweRPLaNT-EAST","pollution":54.8},{"name":"Gdańsk","pollution":54},{"name":"NOWA hutA","pollution":53.2},{"name":"Katowice","pollution":52.8},{"name":"Unknown Area 22 (Zone)","pollution":51.3}]
+2025-08-15 02:13:29:1329 info: List most polluted cities with description response:[{"name":"Warsaw","pollution":58.2},{"name":"Waršaw ","pollution":58},{"name":"kRaKóW","pollution":57.1},{"name":"Station 104 - Silesia (Station)","pollution":55.9},{"name":"Lublin","pollution":55.1},{"name":"PoweRPLaNT-EAST","pollution":54.8},{"name":"Gdańsk","pollution":54},{"name":"NOWA hutA","pollution":53.2},{"name":"Katowice","pollution":52.8},{"name":"Unknown Area 22 (Zone)","pollution":51.3}]
+2025-08-15 02:13:29:1329 info: Valid cities for undefined found: [{"name":"Warsaw","pollution":58.2},{"name":"kRaKóW","pollution":57.1},{"name":"Lublin","pollution":55.1},{"name":"Gdańsk","pollution":54},{"name":"Katowice","pollution":52.8}]
+2025-08-15 02:13:29:1329 info: Valid cities in country undefined: [{"name":"Warsaw","pollution":58.2},{"name":"kRaKóW","pollution":57.1},{"name":"Lublin","pollution":55.1},{"name":"Gdańsk","pollution":54},{"name":"Katowice","pollution":52.8}]
+2025-08-15 02:13:29:1329 info: Polluted cities with description: {"page":null,"limit":null,"total":5,"cities":[]}
+2025-08-15 02:13:29:1329 http: GET /v1/cities/?country=PL&page=1&limit=10 202 178 - 888.660 ms
+
+2025-08-15 02:22:42:2242 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:23:04:234 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:23:08:238 info: List most polluted cities with description
+2025-08-15 02:23:08:238 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:23:09:239 info: data: {"token":"r1aah7vy","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:23:09:239 info: bearerToken: r1aah7vy
+2025-08-15 02:23:09:239 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:23:09:239 info: Mock API result: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"KRAkÓw","pollution":57.1},{"name":"Station 104 - Silesia","pollution":55.9},{"name":"Lublin","pollution":55.1},{"name":"pOweRplanT-eAST (Zone)","pollution":54.8},{"name":"Gdáńsk","pollution":54},{"name":"Nowa Hutâ","pollution":53.2},{"name":"Katowice","pollution":52.8},{"name":"Unknown Area 22","pollution":51.3}]
+2025-08-15 02:23:09:239 info: List most polluted cities with description response:[{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"KRAkÓw","pollution":57.1},{"name":"Station 104 - Silesia","pollution":55.9},{"name":"Lublin","pollution":55.1},{"name":"pOweRplanT-eAST (Zone)","pollution":54.8},{"name":"Gdáńsk","pollution":54},{"name":"Nowa Hutâ","pollution":53.2},{"name":"Katowice","pollution":52.8},{"name":"Unknown Area 22","pollution":51.3}]
+2025-08-15 02:23:09:239 info: Valid cities for PL found: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"KRAkÓw","pollution":57.1},{"name":"Lublin","pollution":55.1},{"name":"Katowice","pollution":52.8}]
+2025-08-15 02:23:09:239 info: Valid cities in country PL: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"KRAkÓw","pollution":57.1},{"name":"Lublin","pollution":55.1},{"name":"Katowice","pollution":52.8}]
+2025-08-15 02:23:11:2311 error: Fetch wiki description for KRAkÓw failed with error: Request failed with status code 404
+2025-08-15 02:23:11:2311 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 3394.657 ms
+
+2025-08-15 02:25:22:2522 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:25:29:2529 info: List most polluted cities with description
+2025-08-15 02:25:29:2529 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:25:29:2529 info: data: {"token":"9922w4a5","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:25:29:2529 info: bearerToken: 9922w4a5
+2025-08-15 02:25:29:2529 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:25:29:2529 info: Mock API result: [{"name":"Warsaw (Area)","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Station 104 - šileśia","pollution":55.9},{"name":"Lublin","pollution":55.1},{"name":"PowerPlant-East","pollution":54.8},{"name":"GdaŃSk","pollution":54},{"name":"Nowã Huta","pollution":53.2},{"name":"katòwIce","pollution":52.8},{"name":"UNKnOwN arEA 22 (Station)","pollution":51.3}]
+2025-08-15 02:25:29:2529 info: List most polluted cities with description response:[{"name":"Warsaw (Area)","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Station 104 - šileśia","pollution":55.9},{"name":"Lublin","pollution":55.1},{"name":"PowerPlant-East","pollution":54.8},{"name":"GdaŃSk","pollution":54},{"name":"Nowã Huta","pollution":53.2},{"name":"katòwIce","pollution":52.8},{"name":"UNKnOwN arEA 22 (Station)","pollution":51.3}]
+2025-08-15 02:25:29:2529 info: Valid cities for PL found: [{"name":"Warsaw ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Lublin","pollution":55.1},{"name":"GdaŃSk","pollution":54}]
+2025-08-15 02:25:29:2529 info: Valid cities in country PL: [{"name":"Warsaw ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Lublin","pollution":55.1},{"name":"GdaŃSk","pollution":54}]
+2025-08-15 02:25:30:2530 error: Fetch wiki description for GdaŃSk failed with error: Request failed with status code 404
+2025-08-15 02:25:30:2530 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 1693.988 ms
+
+2025-08-15 02:30:17:3017 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:30:22:3022 info: List most polluted cities with description
+2025-08-15 02:30:22:3022 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:30:23:3023 info: data: {"token":"iph4rqiu","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:30:23:3023 info: bearerToken: iph4rqiu
+2025-08-15 02:30:23:3023 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:30:23:3023 info: Mock API result: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Station 104 - Silesia","pollution":55.9},{"name":"luBLiN","pollution":55.1},{"name":"PowérPlãnt-èašt","pollution":54.8},{"name":"GDaŃSK","pollution":54},{"name":"Nowa Hûta","pollution":53.2},{"name":"katOWIcè","pollution":52.8},{"name":"Unknown Area 22","pollution":51.3}]
+2025-08-15 02:30:23:3023 info: List most polluted cities with description response:[{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Station 104 - Silesia","pollution":55.9},{"name":"luBLiN","pollution":55.1},{"name":"PowérPlãnt-èašt","pollution":54.8},{"name":"GDaŃSK","pollution":54},{"name":"Nowa Hûta","pollution":53.2},{"name":"katOWIcè","pollution":52.8},{"name":"Unknown Area 22","pollution":51.3}]
+2025-08-15 02:30:23:3023 info: Valid cities for PL found: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"luBLiN","pollution":55.1}]
+2025-08-15 02:30:23:3023 info: Valid cities in country PL: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"luBLiN","pollution":55.1}]
+2025-08-15 02:30:25:3025 error: Fetch wiki description for luBLiN failed with error: Request failed with status code 404
+2025-08-15 02:30:25:3025 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 3430.038 ms
+
+2025-08-15 02:45:58:4558 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:46:02:462 info: List most polluted cities with description
+2025-08-15 02:46:02:462 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:46:02:462 info: data: {"token":"r8f70rfe","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:46:02:462 info: bearerToken: r8f70rfe
+2025-08-15 02:46:02:462 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:46:02:462 info: Mock API result: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Station 104 - śilesia","pollution":55.9},{"name":"lubLin","pollution":55.1},{"name":"POwErPlaNt-eAsT","pollution":54.8},{"name":"Gdańsk (Station)","pollution":54},{"name":"noWA hutA","pollution":53.2},{"name":"Katowice","pollution":52.8},{"name":"Unknown Area 22","pollution":51.3}]
+2025-08-15 02:46:02:462 info: List most polluted cities with description response:[{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Station 104 - śilesia","pollution":55.9},{"name":"lubLin","pollution":55.1},{"name":"POwErPlaNt-eAsT","pollution":54.8},{"name":"Gdańsk (Station)","pollution":54},{"name":"noWA hutA","pollution":53.2},{"name":"Katowice","pollution":52.8},{"name":"Unknown Area 22","pollution":51.3}]
+2025-08-15 02:46:02:462 info: Valid cities for PL found: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"lubLin","pollution":55.1},{"name":"Katowice","pollution":52.8}]
+2025-08-15 02:46:02:462 info: Valid cities in country PL: [{"name":"Warsaw","pollution":58.2},{"name":"Warsaw ","pollution":58},{"name":"lubLin","pollution":55.1},{"name":"Katowice","pollution":52.8}]
+2025-08-15 02:46:04:464 error: Fetch wiki description for lubLin failed with error: Request failed with status code 404
+2025-08-15 02:46:04:464 http: GET /v1/cities/?country=PL&page=1&limit=10 400 49 - 2212.220 ms
+
+2025-08-15 02:46:52:4652 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:47:00:470 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:47:04:474 info: List most polluted cities with description
+2025-08-15 02:47:04:474 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:47:04:474 info: data: {"token":"7mez1ngd","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:47:04:474 info: bearerToken: 7mez1ngd
+2025-08-15 02:47:04:474 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:47:05:475 info: Mock API result: [{"name":"Warsaw","pollution":58.2},{"name":"WàrSaW ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Station 104 - Silesia","pollution":55.9},{"name":"Lúbłin","pollution":55.1},{"name":"PowerPlànt-East (District)","pollution":54.8},{"name":"Gdańsk","pollution":54},{"name":"Nowa Huta (Area)","pollution":53.2},{"name":"kATOWIcE","pollution":52.8},{"name":"UnKnOWN AREa 22","pollution":51.3}]
+2025-08-15 02:47:05:475 info: List most polluted cities with description response:[{"name":"Warsaw","pollution":58.2},{"name":"WàrSaW ","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"Station 104 - Silesia","pollution":55.9},{"name":"Lúbłin","pollution":55.1},{"name":"PowerPlànt-East (District)","pollution":54.8},{"name":"Gdańsk","pollution":54},{"name":"Nowa Huta (Area)","pollution":53.2},{"name":"kATOWIcE","pollution":52.8},{"name":"UnKnOWN AREa 22","pollution":51.3}]
+2025-08-15 02:47:05:475 info: Valid cities for PL found: [{"name":"Warsaw","pollution":58.2},{"name":"kATOWIcE","pollution":52.8}]
+2025-08-15 02:47:05:475 info: Valid cities in country PL: [{"name":"Warsaw","pollution":58.2},{"name":"kATOWIcE","pollution":52.8}]
+2025-08-15 02:47:05:475 info: Polluted cities with description: {"page":1,"limit":10,"total":2,"cities":[{"name":"Warsaw","country":"PL","pollution":58.2,"description":"Warsaw, officially the Capital City of Warsaw, is the capital and largest city of Poland. The metropolis stands on the River Vistula in east-central Poland. Its population is officially estimated at 1.86 million residents within a greater metropolitan area of 3.27 million residents, which makes Warsaw the 6th most-populous city in the European Union. The city area measures 517 km2 (200 sq mi) and comprises 18 districts, while the metropolitan area covers 6,100 km2 (2,355 sq mi). Warsaw is classified as an alpha global city, a major political, economic and cultural hub, and the country's seat of government. It is also the capital of the Masovian Voivodeship."},{"name":"kATOWIcE","country":"PL","pollution":52.8,"description":"Katowice is the capital city of the Silesian Voivodeship in southern Poland and the central city of the Katowice urban area. As of 2021, Katowice has an official population of 286,960, and a resident population estimate of around 315,000. Katowice is a central part of the Metropolis GZM, with a population of 2.3 million, and a part of a larger Katowice–Ostrava metropolitan area that extends into the Czech Republic and has a population of around 5 million people, making it one of the most populous metropolitan areas in the European Union."}]}
+2025-08-15 02:47:05:475 http: GET /v1/cities/?country=PL&page=1&limit=10 202 73 - 1250.137 ms
+
+2025-08-15 02:48:23:4823 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 02:48:28:4828 info: List most polluted cities with description
+2025-08-15 02:48:28:4828 info: URL: https://be-recruitment-task.onrender.com/auth/login
+2025-08-15 02:48:28:4828 info: data: {"token":"zx5cz86l","expiresIn":60,"refreshToken":"xyz456"}
+2025-08-15 02:48:28:4828 info: bearerToken: zx5cz86l
+2025-08-15 02:48:28:4828 info: URL: https://be-recruitment-task.onrender.com/pollution
+2025-08-15 02:48:29:4829 info: Mock API result: [{"name":"wArsaW (District)","pollution":58.2},{"name":"Warsaw  (Area)","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"StaTioN 104 - siLEsiA","pollution":55.9},{"name":"Lublin","pollution":55.1},{"name":"PowerPlant-East","pollution":54.8},{"name":"gDAńsK (Area)","pollution":54},{"name":"Nowa Huta","pollution":53.2},{"name":"Katõwïcë","pollution":52.8},{"name":"Unknown Area 22","pollution":51.3}]
+2025-08-15 02:48:29:4829 info: List most polluted cities with description response:[{"name":"wArsaW (District)","pollution":58.2},{"name":"Warsaw  (Area)","pollution":58},{"name":"Kraków","pollution":57.1},{"name":"StaTioN 104 - siLEsiA","pollution":55.9},{"name":"Lublin","pollution":55.1},{"name":"PowerPlant-East","pollution":54.8},{"name":"gDAńsK (Area)","pollution":54},{"name":"Nowa Huta","pollution":53.2},{"name":"Katõwïcë","pollution":52.8},{"name":"Unknown Area 22","pollution":51.3}]
+2025-08-15 02:48:29:4829 info: Valid cities for PL found: [{"name":"Lublin","pollution":55.1}]
+2025-08-15 02:48:29:4829 info: Valid cities in country PL: [{"name":"Lublin","pollution":55.1}]
+2025-08-15 02:48:29:4829 info: Polluted cities with description: {"page":1,"limit":10,"total":1,"cities":[{"name":"Lublin","country":"PL","pollution":55.1,"description":"Lublin is the ninth-largest city in Poland and the second-largest city of historical Lesser Poland. It is the capital and the centre of Lublin Voivodeship with a population of 336,339. Lublin is the largest Polish city east of the Vistula River, located 153 km (95 mi) southeast of Warsaw."}]}
+2025-08-15 02:48:29:4829 http: GET /v1/cities/?country=PL&page=1&limit=10 202 400 - 1506.569 ms
+
+2025-08-15 10:59:12:5912 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 11:01:24:124 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 11:01:30:130 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 11:03:34:334 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 11:04:04:44 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/
+2025-08-15 11:04:27:427 info: Server listening on port 3000 at development - URL:- http://localhost:3000/v1/

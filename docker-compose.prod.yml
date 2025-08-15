@@ -1,0 +1,6 @@
+version: '3'
+
+services:
+    node-server:
+        container_name: node-server-prod
+        command: npm run start

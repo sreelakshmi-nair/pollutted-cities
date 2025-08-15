@@ -1,0 +1,12 @@
+2025-08-15 01:48:22:4822 error: Error fetching data: Request failed with status code 404
+2025-08-15 01:49:15:4915 error: Error fetching data: Request failed with status code 401
+2025-08-15 02:01:47:147 error: Error fetching data: Request failed with status code 400
+2025-08-15 02:04:35:435 error: Error fetching data: Request failed with status code 400
+2025-08-15 02:07:33:733 error: Error fetching data: Request failed with status code 400
+2025-08-15 02:08:18:818 error: Error fetching data: Request failed with status code 400
+2025-08-15 02:08:38:838 error: Error fetching data: AxiosError: Request failed with status code 400
+2025-08-15 02:12:13:1213 error: Error fetching data: AxiosError: Request failed with status code 400
+2025-08-15 02:23:11:2311 error: Fetch wiki description for KRAkÓw failed with error: Request failed with status code 404
+2025-08-15 02:25:30:2530 error: Fetch wiki description for GdaŃSk failed with error: Request failed with status code 404
+2025-08-15 02:30:25:3025 error: Fetch wiki description for luBLiN failed with error: Request failed with status code 404
+2025-08-15 02:46:04:464 error: Fetch wiki description for lubLin failed with error: Request failed with status code 404

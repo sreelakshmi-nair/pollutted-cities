@@ -1,0 +1,27 @@
+version: '3'
+
+services:
+    node-server:
+        build:
+            context: .
+            dockerfile: Dockerfile
+        image: node-server
+        restart: always
+        container_name: node-app
+        env_file:
+            - ./.env
+        volumes:
+            - .:/app/
+        ports:
+            - '3001:3001'
+        command: npm start
+
+    dozzle:
+        container_name: dozzle
+        image: amir20/dozzle:latest
+        volumes:
+            - /var/run/docker.sock:/var/run/docker.sock
+        ports:
+            - 9999:8080
+        depends_on:
+            - node-server
